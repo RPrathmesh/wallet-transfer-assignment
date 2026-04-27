@@ -1,0 +1,7 @@
+pgConfig:
+    db_user: User
+    db_password: 1234
+    db_host: localhost
+    db_port: 5432
+    db_name: WalletTransfer
+    sslmode: disable
